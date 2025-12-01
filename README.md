@@ -124,10 +124,10 @@ Documentación: La API está documentada en vivo con Swagger UI, accesible en: h
 
 [Reyes Andrés](https://github.com/andres8073562)
 
- Link al Repo del Frontend
+Link al Repo del Frontend
 (https://github.com/andres8073562/ProyectoExpress_Frontend_RomanMateo_ReyesAndres).
 
-Repositorio Frontend: [PENDIENTE: Insertar enlace al repo del frontend aquí]
+
 
 
 
